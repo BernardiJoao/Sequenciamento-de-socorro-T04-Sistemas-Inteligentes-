@@ -1,0 +1,1 @@
+# Sequenciamento-de-socorro-T04-Sistemas-Inteligentes-
